@@ -5,7 +5,7 @@ import { useCallback, useState } from "react";
 const PAINEL_ARQUIVOS = "https://totalconecta.totalexpress.com.br/painel-encomendas/painel-arquivos";
 const PAINEL_COLETAS = "https://totalconecta.totalexpress.com.br/painel-encomendas/painel-coletas";
 const USUARIO = "brunofil65699";
-const SENHA = "Total2026@@";
+const SENHA = "Cliente@2026***";
 
 interface XmlItem {
   name: string;

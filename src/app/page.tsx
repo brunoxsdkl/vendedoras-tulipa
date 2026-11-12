@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CnpjLookup } from "./cnpj-lookup";
 
 const menuItems = [
   {
@@ -130,6 +131,15 @@ export default function Home() {
               ))}
             </div>
           </div>
+        </section>
+
+        <section id="consulta-cnpj" className="container tools-section">
+          <div className="section-heading">
+            <span className="eyebrow">Consulta</span>
+            <h2>🔍 Consulta de CNPJ</h2>
+            <p>Busque dados cadastrais, endereço e inscrição estadual de qualquer empresa.</p>
+          </div>
+          <CnpjLookup />
         </section>
 
         <section id="ferramentas" className="container tools-section">

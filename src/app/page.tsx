@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { CnpjLookup } from "./cnpj-lookup";
 
 const menuItems = [
   {
@@ -59,6 +58,13 @@ const menuItems = [
     badge: "Entregas",
   },
   {
+    href: "/rastreio",
+    icon: "📦",
+    title: "Rastreio por NF",
+    desc: "Consulte o rastreio da encomenda na Total Express pelo número da nota fiscal.",
+    badge: "Entregas",
+  },
+  {
     href: "/cursos",
     icon: "\u{1F393}",
     title: "Cursos",
@@ -115,7 +121,7 @@ export default function Home() {
 
           <div className="hero-card" aria-label="Resumo do painel">
             <div className="hero-card-top">
-              <img src="/total-express.png" alt="Tulipa" />
+              <img src="/logo.jpg" alt="Tulipa" />
               <div>
                 <strong>VENDEDORAS</strong>
                 <span>Tulipa</span>
@@ -131,15 +137,6 @@ export default function Home() {
               ))}
             </div>
           </div>
-        </section>
-
-        <section id="consulta-cnpj" className="container tools-section">
-          <div className="section-heading">
-            <span className="eyebrow">Consulta</span>
-            <h2>🔍 Consulta de CNPJ</h2>
-            <p>Busque dados cadastrais, endereço e inscrição estadual de qualquer empresa.</p>
-          </div>
-          <CnpjLookup />
         </section>
 
         <section id="ferramentas" className="container tools-section">
@@ -173,7 +170,7 @@ function Header() {
   return (
     <header className="header">
       <div className="header-inner">
-        <img src="/total-express.png" alt="Tulipa" className="header-logo" />
+        <img src="/logo.jpg" alt="Tulipa" className="header-logo" />
         <div className="header-text">
           <span>Sistema interno</span>
           <h1>VENDEDORAS - TULIPA</h1>

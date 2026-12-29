@@ -60,6 +60,13 @@ const NOMES_CURSOS_BLOG = [
   "Velas Artesanais – Apostila Completa",
   "Cosméticos & Perfumaria Artesanal",
   "Produtos de Limpeza Artesanais",
+  "Velas Artesanais - Turma 2027",
+  "Cosméticos & Perfumaria - Turma 2027",
+  "Saboaria Básica - Turma 2027",
+  "Produtos de Limpeza - Turma 2027",
+  "Saboaria Fitoterápica - Turma 2027",
+  "Velas Artesanais 2 - Turma 2027",
+  "Cosméticos & Perfumaria 2 - Turma 2027",
 ];
 
 const MENSAGEM_AGRADECIMENTO_PADRAO =
